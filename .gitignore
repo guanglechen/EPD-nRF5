@@ -91,3 +91,9 @@ _build/
 RTE_Components.h
 EventRecorderStub.scvd
 JLinkLog.txt
+
+# Local Codex BLE helper runtime
+.venv/
+__pycache__/
+codex_driver/__pycache__/
+codex_driver/*.png
